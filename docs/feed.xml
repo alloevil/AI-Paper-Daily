@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W49 (2026-11-25 ~ 2026-12-01)</title>
@@ -118,6 +118,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own? (2026-12-04)</title>
+      <description>Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging ...</description>
+      <link>https://arxiv.org/abs/2612.05675</link>
+      <guid>https://arxiv.org/abs/2612.05675#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WBench-Long: Benchmarking Interactive World Models from Minute to Hour (2026-12-04)</title>
+      <description>Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBenc...</description>
+      <link>https://arxiv.org/abs/2612.05396</link>
+      <guid>https://arxiv.org/abs/2612.05396#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 TraceMetis: Towards Agent Comprehensibility (2026-12-04)</title>
+      <description>Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, ...</description>
+      <link>http://arxiv.org/abs/2612.05953v1</link>
+      <guid>http://arxiv.org/abs/2612.05953v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI (2026-12-04)</title>
+      <description>Agentic Artificial Intelligence (AI) has shifted from text generators to autonomous systems that can run unsupervised; calling external tools to retrieve information and executing tasks to achieve use...</description>
+      <link>http://arxiv.org/abs/2612.05593v1</link>
+      <guid>http://arxiv.org/abs/2612.05593v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights (2026-12-04)</title>
+      <description>Segmentation networks deployed to inspect civil infrastructure lose accuracy when their weights are corrupted, compressed for edge devices or exposed to new imaging conditions, and retraining is often...</description>
+      <link>http://arxiv.org/abs/2612.05434v1</link>
+      <guid>http://arxiv.org/abs/2612.05434v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness (2026-12-04)</title>
+      <description>Agents based on large language models (LLMs) that utilize tools must make a critical decision before taking any action: whether to act immediately, verify information first, seek clarification from th...</description>
+      <link>http://arxiv.org/abs/2612.05236v1</link>
+      <guid>http://arxiv.org/abs/2612.05236v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Predict the Product, Not the Observation: Product-Level World Models for Coding Agents (2026-12-04)</title>
+      <description>World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, ...</description>
+      <link>http://arxiv.org/abs/2612.04946v1</link>
+      <guid>http://arxiv.org/abs/2612.04946v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (2026-12-04)</title>
+      <description>AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments...</description>
+      <link>http://arxiv.org/abs/2612.04826v1</link>
+      <guid>http://arxiv.org/abs/2612.04826v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Agentic Aerospace Engineering Design Case Study Using GenAI Workbench (2026-12-04)</title>
+      <description>Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI ...</description>
+      <link>http://arxiv.org/abs/2612.04639v1</link>
+      <guid>http://arxiv.org/abs/2612.04639v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks (2026-12-04)</title>
+      <description>Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge bas...</description>
+      <link>http://arxiv.org/abs/2612.04598v1</link>
+      <guid>http://arxiv.org/abs/2612.04598v1#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls (2026-12-03)</title>
@@ -398,76 +468,6 @@
       <link>https://arxiv.org/abs/2611.33010</link>
       <guid>https://arxiv.org/abs/2611.33010#2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks (2026-11-25)</title>
-      <description>People reason with pictures as well as words. Interleaved multimodal reasoning gives models a similar way to solve problems by creating intermediate images and using them to guide further reasoning. T...</description>
-      <link>https://arxiv.org/abs/2611.32183</link>
-      <guid>https://arxiv.org/abs/2611.32183#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds (2026-11-25)</title>
-      <description>In-context learning (ICL) lets agents acquire new rules from context and adapt to user-specific requirements at inference time. The same frontier agents now operate both computers and robots, yet thei...</description>
-      <link>https://arxiv.org/abs/2611.32649</link>
-      <guid>https://arxiv.org/abs/2611.32649#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Qwen-Image-HD: Autoregressive Diffusion for High Definition Image Generation (2026-11-25)</title>
-      <description>Fine-tuning a generator on a complete high-resolution canvas requires long image sequences and substantial computation, yet local regions can still exhibit unnatural repetitive stripes when training r...</description>
-      <link>https://arxiv.org/abs/2611.32736</link>
-      <guid>https://arxiv.org/abs/2611.32736#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Reinforcing Diffusion Models by Instantaneous Trajectory Distribution Matching (2026-11-25)</title>
-      <description>Forward diffusion reinforcement learning (RL)---enabling deterministic ODE sampling without trajectory backpropagation---has grown increasingly popular for efficiently aligning diffusion models. Howev...</description>
-      <link>https://arxiv.org/abs/2611.30986</link>
-      <guid>https://arxiv.org/abs/2611.30986#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction (2026-11-25)</title>
-      <description>Multi-reference image generation requires a model to preserve the appearance of selected subjects while arranging them according to an instruction. Despite recent progress in reference-based generatio...</description>
-      <link>https://arxiv.org/abs/2611.32462</link>
-      <guid>https://arxiv.org/abs/2611.32462#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration (2026-11-25)</title>
-      <description>LLM agents that drive stateful tools (e.g., interactive shells, design environments, simulation engines) frequently need to clone, backtrack, and parallelize live sessions to support exploration. Howe...</description>
-      <link>http://arxiv.org/abs/2611.32255v1</link>
-      <guid>http://arxiv.org/abs/2611.32255v1#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls (2026-11-25)</title>
-      <description>Code-executing LLM agents submit blocks of code that issue several API writes. If a block fails after some of its writes have taken effect, the agent rewrites the block and continues. It is unknown ho...</description>
-      <link>http://arxiv.org/abs/2611.31554v1</link>
-      <guid>http://arxiv.org/abs/2611.31554v1#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control (2026-11-24)</title>
-      <description>Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving...</description>
-      <link>https://arxiv.org/abs/2611.29897</link>
-      <guid>https://arxiv.org/abs/2611.29897#2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness (2026-11-24)</title>
-      <description>Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within ...</description>
-      <link>https://arxiv.org/abs/2611.31201</link>
-      <guid>https://arxiv.org/abs/2611.31201#2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorldLeague: Benchmarking Physical Agency (2026-11-24)</title>
-      <description>AI systems can now operate Blender, follow instructions in complex video games, and manipulate objects with robot arms. What range of physical goals can today's AI systems achieve autonomously? Answer...</description>
-      <link>https://arxiv.org/abs/2611.30989</link>
-      <guid>https://arxiv.org/abs/2611.30989#2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
