@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W49 (2026-11-25 ~ 2026-12-01)</title>
@@ -118,6 +118,62 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows (2026-12-05)</title>
+      <description>Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing...</description>
+      <link>http://arxiv.org/abs/2612.06015v1</link>
+      <guid>http://arxiv.org/abs/2612.06015v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Cheap Date? Measuring The Cost of Agentic AI Romance Scam (2026-12-05)</title>
+      <description>AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for ...</description>
+      <link>http://arxiv.org/abs/2612.06014v1</link>
+      <guid>http://arxiv.org/abs/2612.06014v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning (2026-12-05)</title>
+      <description>Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reas...</description>
+      <link>http://arxiv.org/abs/2612.05939v1</link>
+      <guid>http://arxiv.org/abs/2612.05939v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems (2026-12-05)</title>
+      <description>Enterprise AI applications often require connecting information that is distributed across multiple confidential documents to third-party AI systems. To mitigate privacy and security risks, we advocat...</description>
+      <link>http://arxiv.org/abs/2612.05915v1</link>
+      <guid>http://arxiv.org/abs/2612.05915v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems (2026-12-05)</title>
+      <description>Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or &quot;the business&quot;, accountability is not clearly assigned. This paper presents a traceable, machin...</description>
+      <link>http://arxiv.org/abs/2612.05774v1</link>
+      <guid>http://arxiv.org/abs/2612.05774v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints (2026-12-05)</title>
+      <description>Agentic artificial intelligence (AI) is reshaping intelligent services from single-step inference into multi-step workflows, where a high-level user intent is decomposed into a series of interdependen...</description>
+      <link>http://arxiv.org/abs/2612.05769v1</link>
+      <guid>http://arxiv.org/abs/2612.05769v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement (2026-12-05)</title>
+      <description>Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interacti...</description>
+      <link>http://arxiv.org/abs/2612.05702v1</link>
+      <guid>http://arxiv.org/abs/2612.05702v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Trace-Aligned Diagnostics for Agentic AI Pipelines (2026-12-05)</title>
+      <description>Agentic AI systems are increasingly deployed within complex pipelines, where failures often arise from interactions across reasoning steps, tool calls, and external environments. In such settings, und...</description>
+      <link>http://arxiv.org/abs/2612.05659v1</link>
+      <guid>http://arxiv.org/abs/2612.05659v1#2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own? (2026-12-04)</title>
@@ -412,62 +468,6 @@
       <link>https://arxiv.org/abs/2611.34941</link>
       <guid>https://arxiv.org/abs/2611.34941#2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding (2026-11-26)</title>
-      <description>Multi-page document vision-language models encode each page independently, creating a feature-level discontinuity at page boundaries: visual tokens are formed without access to content on adjacent pag...</description>
-      <link>https://arxiv.org/abs/2611.34420</link>
-      <guid>https://arxiv.org/abs/2611.34420#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 HOG-WAM: Improving Visual Robustness through Future Gradient Prediction (2026-11-26)</title>
-      <description>World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. We introduce HOG-WAM, which adds future Histograms of Oriented Gradients ...</description>
-      <link>https://arxiv.org/abs/2611.34811</link>
-      <guid>https://arxiv.org/abs/2611.34811#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data (2026-11-26)</title>
-      <description>A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasi...</description>
-      <link>https://arxiv.org/abs/2611.33579</link>
-      <guid>https://arxiv.org/abs/2611.33579#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos (2026-11-26)</title>
-      <description>Embodied agents operating around people must not only recognize social cues, but also decide when the available evidence is sufficient, whether to intervene, and how to respond without violating socia...</description>
-      <link>https://arxiv.org/abs/2611.34347</link>
-      <guid>https://arxiv.org/abs/2611.34347#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts (2026-11-26)</title>
-      <description>AI wearables, such as smart glasses, extend the context available to agents beyond digital environments to users' physical surroundings. With these devices, computer tasks can originate from users' on...</description>
-      <link>https://arxiv.org/abs/2611.34466</link>
-      <guid>https://arxiv.org/abs/2611.34466#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe (2026-11-25)</title>
-      <description>AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still ...</description>
-      <link>https://arxiv.org/abs/2611.32884</link>
-      <guid>https://arxiv.org/abs/2611.32884#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PartAgent: Agentic 3D Part Segmentation via Expert Integration and Closed-Loop Refinement (2026-11-25)</title>
-      <description>Segmenting a 3D object into semantically meaningful parts requires joint reasoning about geometric structure and semantic context. Pretrained 3D experts provide spatially grounded region proposals, wh...</description>
-      <link>https://arxiv.org/abs/2611.32554</link>
-      <guid>https://arxiv.org/abs/2611.32554#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies (2026-11-25)</title>
-      <description>Can a simple mirror expose the limitations of today's robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliabl...</description>
-      <link>https://arxiv.org/abs/2611.33010</link>
-      <guid>https://arxiv.org/abs/2611.33010#2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
