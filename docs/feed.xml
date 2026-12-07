@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W49 (2026-11-25 ~ 2026-12-01)</title>
@@ -118,6 +118,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale (2026-12-07)</title>
+      <description>Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is gov...</description>
+      <link>https://arxiv.org/abs/2612.07395</link>
+      <guid>https://arxiv.org/abs/2612.07395#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 CodeV: Taming Video Generation via Agentic Coding (2026-12-07)</title>
+      <description>Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, composi...</description>
+      <link>https://arxiv.org/abs/2612.07890</link>
+      <guid>https://arxiv.org/abs/2612.07890#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game (2026-12-07)</title>
+      <description>Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play...</description>
+      <link>https://arxiv.org/abs/2612.07628</link>
+      <guid>https://arxiv.org/abs/2612.07628#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents (2026-12-07)</title>
+      <description>Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and devi...</description>
+      <link>https://arxiv.org/abs/2612.07271</link>
+      <guid>https://arxiv.org/abs/2612.07271#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Denoising Predictive Coding: End-to-End Generative World Models (2026-12-07)</title>
+      <description>World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce...</description>
+      <link>https://arxiv.org/abs/2612.07941</link>
+      <guid>https://arxiv.org/abs/2612.07941#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents (2026-12-07)</title>
+      <description>Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to t...</description>
+      <link>http://arxiv.org/abs/2612.07857v1</link>
+      <guid>http://arxiv.org/abs/2612.07857v1#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones (2026-12-07)</title>
+      <description>Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the la...</description>
+      <link>http://arxiv.org/abs/2612.07644v1</link>
+      <guid>http://arxiv.org/abs/2612.07644v1#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning (2026-12-07)</title>
+      <description>Out-of-distribution (OOD) detection is essential for deploying neural networks in open-world settings, yet many existing detectors operate on neural statistics and provide limited insight into why an ...</description>
+      <link>http://arxiv.org/abs/2612.07247v1</link>
+      <guid>http://arxiv.org/abs/2612.07247v1#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights (2026-12-07)</title>
+      <description>Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in...</description>
+      <link>http://arxiv.org/abs/2612.06726v1</link>
+      <guid>http://arxiv.org/abs/2612.06726v1#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples (2026-12-07)</title>
+      <description>In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's in...</description>
+      <link>http://arxiv.org/abs/2612.06456v1</link>
+      <guid>http://arxiv.org/abs/2612.06456v1#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows (2026-12-05)</title>
@@ -398,76 +468,6 @@
       <link>http://arxiv.org/abs/2611.34841v1</link>
       <guid>http://arxiv.org/abs/2611.34841v1#2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination (2026-11-27)</title>
-      <description>LLM agents increasingly rely on external memory, yet they still hallucinate about what they remember. Often the correct memory is retrieved and placed in the prompt, but the answer contradicts it or t...</description>
-      <link>http://arxiv.org/abs/2611.34762v1</link>
-      <guid>http://arxiv.org/abs/2611.34762v1#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs (2026-11-27)</title>
-      <description>Temporal knowledge graphs (TKGs) continually introduce emerging entities whose interaction histories evolve from zero-shot debuts into sparse, bursty few-shot trajectories. However, current paradigms ...</description>
-      <link>http://arxiv.org/abs/2611.34708v1</link>
-      <guid>http://arxiv.org/abs/2611.34708v1#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models (2026-11-27)</title>
-      <description>Answering a knowledge-based visual question requires first recognizing the entity in the image and then recalling knowledge about it. Thinking vision-language models (VLMs) reason for thousands of tok...</description>
-      <link>http://arxiv.org/abs/2611.34681v1</link>
-      <guid>http://arxiv.org/abs/2611.34681v1#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Grounding User Preferences in Shared Multimodal Concepts for Recommendation (2026-11-27)</title>
-      <description>Multimodal recommendation has substantially advanced item understanding by incorporating rich visual and textual content. Yet user preferences are still commonly encoded as implicit signals tied to in...</description>
-      <link>http://arxiv.org/abs/2611.34436v1</link>
-      <guid>http://arxiv.org/abs/2611.34436v1#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams (2026-11-27)</title>
-      <description>Large language model (LLM) agents are evolving from passive chatbots into autonomous systems that operate continuously in dynamic environments. Such agents need not only solve current tasks but also l...</description>
-      <link>http://arxiv.org/abs/2611.34400v1</link>
-      <guid>http://arxiv.org/abs/2611.34400v1#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Real2SimLab: A Unified Platform for Real-to-Simulation Transfer (2026-11-26)</title>
-      <description>Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry. Recently, coding agents have become capable of generating simulation...</description>
-      <link>https://arxiv.org/abs/2611.34849</link>
-      <guid>https://arxiv.org/abs/2611.34849#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Sage-Med: Scaling Medical Multimodal Intelligence (2026-11-26)</title>
-      <description>Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs ten...</description>
-      <link>https://arxiv.org/abs/2611.34575</link>
-      <guid>https://arxiv.org/abs/2611.34575#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Mixture-of-Loops Transformer (2026-11-26)</title>
-      <description>Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne...</description>
-      <link>https://arxiv.org/abs/2611.34923</link>
-      <guid>https://arxiv.org/abs/2611.34923#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation (2026-11-26)</title>
-      <description>Code-driven video generation asks a coding agent to write and run rendering programs. This gives exact control over typography, data visualizations, synchronized audio, and multi-shot scenes, and it l...</description>
-      <link>https://arxiv.org/abs/2611.34237</link>
-      <guid>https://arxiv.org/abs/2611.34237#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Improving and Expanding Video Editing Capabilities Without Videos (2026-11-26)</title>
-      <description>Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible...</description>
-      <link>https://arxiv.org/abs/2611.34941</link>
-      <guid>https://arxiv.org/abs/2611.34941#2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
