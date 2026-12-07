@@ -5,8 +5,15 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>📊 Weekly roundup 2026-W50 (2026-12-02 ~ 2026-12-08)</title>
+      <description>Top 15 of the last 7 days by heat: MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale; CodeV: Taming Video Generation via Agentic Coding; PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game; MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents; Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?…</description>
+      <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W50.html</link>
+      <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W50.html</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>📊 Weekly roundup 2026-W49 (2026-11-25 ~ 2026-12-01)</title>
       <description>Top 15 of the last 7 days by heat: Real2SimLab: A Unified Platform for Real-to-Simulation Transfer; Sage-Med: Scaling Medical Multimodal Intelligence; Mixture-of-Loops Transformer; Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe; VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation…</description>
