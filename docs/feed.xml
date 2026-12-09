@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W50 (2026-12-02 ~ 2026-12-08)</title>
@@ -125,6 +125,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model (2026-12-10)</title>
+      <description>A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead...</description>
+      <link>https://arxiv.org/abs/2612.12517</link>
+      <guid>https://arxiv.org/abs/2612.12517#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion (2026-12-10)</title>
+      <description>Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that ...</description>
+      <link>https://arxiv.org/abs/2612.13005</link>
+      <guid>https://arxiv.org/abs/2612.13005#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On (2026-12-10)</title>
+      <description>Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ...</description>
+      <link>https://arxiv.org/abs/2612.13700</link>
+      <guid>https://arxiv.org/abs/2612.13700#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer (2026-12-10)</title>
+      <description>Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Dif...</description>
+      <link>https://arxiv.org/abs/2612.12225</link>
+      <guid>https://arxiv.org/abs/2612.12225#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents (2026-12-10)</title>
+      <description>As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...</description>
+      <link>https://arxiv.org/abs/2612.13675</link>
+      <guid>https://arxiv.org/abs/2612.13675#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 RiboLoop: A parameter-efficient and interpretable RNA foundation Model (2026-12-10)</title>
+      <description>RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains ...</description>
+      <link>https://arxiv.org/abs/2612.12434</link>
+      <guid>https://arxiv.org/abs/2612.12434#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 What Memory Do World Models Need? (2026-12-10)</title>
+      <description>Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To...</description>
+      <link>https://arxiv.org/abs/2612.13504</link>
+      <guid>https://arxiv.org/abs/2612.13504#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 OfficeRL: Training Office-Editing Agents via Verified Task Synthesis (2026-12-10)</title>
+      <description>Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused larg...</description>
+      <link>http://arxiv.org/abs/2612.13448v1</link>
+      <guid>http://arxiv.org/abs/2612.13448v1#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 OpticsLab: Can LLM Agents Run Laboratory Experiments? (2026-12-10)</title>
+      <description>Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Proble...</description>
+      <link>http://arxiv.org/abs/2612.13082v1</link>
+      <guid>http://arxiv.org/abs/2612.13082v1#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data (2026-12-10)</title>
+      <description>Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Au...</description>
+      <link>http://arxiv.org/abs/2612.12986v1</link>
+      <guid>http://arxiv.org/abs/2612.12986v1#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds (2026-12-08)</title>
@@ -405,76 +475,6 @@
       <link>http://arxiv.org/abs/2612.02922v1</link>
       <guid>http://arxiv.org/abs/2612.02922v1#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program (2026-12-03)</title>
-      <description>Organizations train &quot;AI champions&quot; expecting their tools to spread across routine work, yet uptake stalls. We ask where spread stalls from tool creation to colleague execution, and what bounds such ex...</description>
-      <link>http://arxiv.org/abs/2612.02884v1</link>
-      <guid>http://arxiv.org/abs/2612.02884v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (2026-12-03)</title>
-      <description>Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means...</description>
-      <link>http://arxiv.org/abs/2612.02421v1</link>
-      <guid>http://arxiv.org/abs/2612.02421v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt (2026-12-03)</title>
-      <description>Large Language Model (LLM) agents run long sessions that all begin with the same system prompt, which holds the agent's instructions and the documentation of its tools. Serving engines store this shar...</description>
-      <link>http://arxiv.org/abs/2612.00909v1</link>
-      <guid>http://arxiv.org/abs/2612.00909v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision (2026-12-03)</title>
-      <description>World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retainin...</description>
-      <link>https://arxiv.org/abs/2612.03426</link>
-      <guid>https://arxiv.org/abs/2612.03426#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 How Selection Shapes Diversity in LLM Ecosystems (2026-12-03)</title>
-      <description>LLMs are becoming actors within broader ecosystems where they compete for attention and use. In daily use, we choose LLMs, versions, and configurations (e.g., reasoning effort) depending on the task. ...</description>
-      <link>http://arxiv.org/abs/2612.03445v1</link>
-      <guid>http://arxiv.org/abs/2612.03445v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable (2026-12-03)</title>
-      <description>Agricultural decisions such as variety selection, fertilizer dosing, and scheme eligibility directly affect farmers' yields and livelihoods. Farmers increasingly turn to LLM-based assistants for these...</description>
-      <link>http://arxiv.org/abs/2612.03395v1</link>
-      <guid>http://arxiv.org/abs/2612.03395v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation (2026-12-03)</title>
-      <description>We present MATSIM-AGENTS, an open-source agentic AI framework for atomistic materials investigation on leadership-class HPC systems. The framework integrates LLM, MLIP, and first-principles simulation...</description>
-      <link>http://arxiv.org/abs/2612.03341v1</link>
-      <guid>http://arxiv.org/abs/2612.03341v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering (2026-12-03)</title>
-      <description>Growing data-privacy and governance demands increasingly compel institutions to self-host language models rather than transmitting sensitive queries and proprietary knowledge graphs (KGs) to external ...</description>
-      <link>http://arxiv.org/abs/2612.03321v1</link>
-      <guid>http://arxiv.org/abs/2612.03321v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model (2026-11-30)</title>
-      <description>A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representat...</description>
-      <link>https://arxiv.org/abs/2611.37375</link>
-      <guid>https://arxiv.org/abs/2611.37375#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation (2026-11-30)</title>
-      <description>On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with...</description>
-      <link>https://arxiv.org/abs/2611.36826</link>
-      <guid>https://arxiv.org/abs/2611.36826#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
