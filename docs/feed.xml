@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W50 (2026-12-02 ~ 2026-12-08)</title>
@@ -125,6 +125,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Multiplicity Amnesia and Paralysis in LLM Data Agents (2026-12-11)</title>
+      <description>LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (mu...</description>
+      <link>http://arxiv.org/abs/2612.15333v1</link>
+      <guid>http://arxiv.org/abs/2612.15333v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection (2026-12-11)</title>
+      <description>Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box pr...</description>
+      <link>http://arxiv.org/abs/2612.15425v1</link>
+      <guid>http://arxiv.org/abs/2612.15425v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail (2026-12-11)</title>
+      <description>Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio...</description>
+      <link>http://arxiv.org/abs/2612.15411v1</link>
+      <guid>http://arxiv.org/abs/2612.15411v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups (2026-12-11)</title>
+      <description>Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation...</description>
+      <link>http://arxiv.org/abs/2612.15369v1</link>
+      <guid>http://arxiv.org/abs/2612.15369v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation (2026-12-11)</title>
+      <description>Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Exist...</description>
+      <link>http://arxiv.org/abs/2612.15364v1</link>
+      <guid>http://arxiv.org/abs/2612.15364v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play (2026-12-11)</title>
+      <description>Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand du...</description>
+      <link>http://arxiv.org/abs/2612.15329v1</link>
+      <guid>http://arxiv.org/abs/2612.15329v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Cooperation Bench: Tools Are Easy, People Are Hard (2026-12-11)</title>
+      <description>An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafti...</description>
+      <link>http://arxiv.org/abs/2612.15271v1</link>
+      <guid>http://arxiv.org/abs/2612.15271v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Fairness in Cooperative Coevolution: Ownership, Order, and Share (2026-12-11)</title>
+      <description>Many complex optimization problems decompose into coupled subproblems, and cooperative coevolution (CC) exploits this structure through decomposition and resource allocation. Contribution-based CC fav...</description>
+      <link>http://arxiv.org/abs/2612.15159v1</link>
+      <guid>http://arxiv.org/abs/2612.15159v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents (2026-12-11)</title>
+      <description>Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon mu...</description>
+      <link>http://arxiv.org/abs/2612.15113v1</link>
+      <guid>http://arxiv.org/abs/2612.15113v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG (2026-12-11)</title>
+      <description>Knowledge-graph-augmented RAG (KG-RAG) connects information across documents through entity--relation graphs, providing a natural mechanism for recovering evidence chains in multi-hop QA. However, exi...</description>
+      <link>http://arxiv.org/abs/2612.15038v1</link>
+      <guid>http://arxiv.org/abs/2612.15038v1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model (2026-12-10)</title>
@@ -405,76 +475,6 @@
       <link>https://arxiv.org/abs/2612.05396</link>
       <guid>https://arxiv.org/abs/2612.05396#2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 TraceMetis: Towards Agent Comprehensibility (2026-12-04)</title>
-      <description>Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, ...</description>
-      <link>http://arxiv.org/abs/2612.05953v1</link>
-      <guid>http://arxiv.org/abs/2612.05953v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI (2026-12-04)</title>
-      <description>Agentic Artificial Intelligence (AI) has shifted from text generators to autonomous systems that can run unsupervised; calling external tools to retrieve information and executing tasks to achieve use...</description>
-      <link>http://arxiv.org/abs/2612.05593v1</link>
-      <guid>http://arxiv.org/abs/2612.05593v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights (2026-12-04)</title>
-      <description>Segmentation networks deployed to inspect civil infrastructure lose accuracy when their weights are corrupted, compressed for edge devices or exposed to new imaging conditions, and retraining is often...</description>
-      <link>http://arxiv.org/abs/2612.05434v1</link>
-      <guid>http://arxiv.org/abs/2612.05434v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness (2026-12-04)</title>
-      <description>Agents based on large language models (LLMs) that utilize tools must make a critical decision before taking any action: whether to act immediately, verify information first, seek clarification from th...</description>
-      <link>http://arxiv.org/abs/2612.05236v1</link>
-      <guid>http://arxiv.org/abs/2612.05236v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Predict the Product, Not the Observation: Product-Level World Models for Coding Agents (2026-12-04)</title>
-      <description>World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, ...</description>
-      <link>http://arxiv.org/abs/2612.04946v1</link>
-      <guid>http://arxiv.org/abs/2612.04946v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (2026-12-04)</title>
-      <description>AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments...</description>
-      <link>http://arxiv.org/abs/2612.04826v1</link>
-      <guid>http://arxiv.org/abs/2612.04826v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Agentic Aerospace Engineering Design Case Study Using GenAI Workbench (2026-12-04)</title>
-      <description>Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI ...</description>
-      <link>http://arxiv.org/abs/2612.04639v1</link>
-      <guid>http://arxiv.org/abs/2612.04639v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks (2026-12-04)</title>
-      <description>Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge bas...</description>
-      <link>http://arxiv.org/abs/2612.04598v1</link>
-      <guid>http://arxiv.org/abs/2612.04598v1#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls (2026-12-03)</title>
-      <description>An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context Protocol (MCP) authorization does not prevent this, because it decides at token...</description>
-      <link>http://arxiv.org/abs/2612.03586v1</link>
-      <guid>http://arxiv.org/abs/2612.03586v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs (2026-12-03)</title>
-      <description>Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and consistency. Previous work in Question Answering an...</description>
-      <link>http://arxiv.org/abs/2612.02922v1</link>
-      <guid>http://arxiv.org/abs/2612.02922v1#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
