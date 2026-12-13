@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W50 (2026-12-02 ~ 2026-12-08)</title>
@@ -125,6 +125,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (2026-12-14)</title>
+      <description>Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead repr...</description>
+      <link>https://arxiv.org/abs/2612.17181</link>
+      <guid>https://arxiv.org/abs/2612.17181#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent (2026-12-14)</title>
+      <description>Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-bas...</description>
+      <link>https://arxiv.org/abs/2612.17172</link>
+      <guid>https://arxiv.org/abs/2612.17172#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Understanding and Harnessing Latent Knowledge in Large Foundation Models (2026-12-14)</title>
+      <description>Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual quest...</description>
+      <link>https://arxiv.org/abs/2612.17246</link>
+      <guid>https://arxiv.org/abs/2612.17246#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Code as Pixels: Language Model Programs for Better Image Diffusion (2026-12-14)</title>
+      <description>Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet...</description>
+      <link>https://arxiv.org/abs/2612.17346</link>
+      <guid>https://arxiv.org/abs/2612.17346#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos (2026-12-14)</title>
+      <description>Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framew...</description>
+      <link>https://arxiv.org/abs/2612.16918</link>
+      <guid>https://arxiv.org/abs/2612.16918#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Can Coding Agents Build Search Engines? (2026-12-14)</title>
+      <description>Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark ...</description>
+      <link>https://arxiv.org/abs/2612.16984</link>
+      <guid>https://arxiv.org/abs/2612.16984#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models (2026-12-14)</title>
+      <description>Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both...</description>
+      <link>https://arxiv.org/abs/2612.16321</link>
+      <guid>https://arxiv.org/abs/2612.16321#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Planopolis: From a Single Layout to a Realistic 3D Urban World (2026-12-14)</title>
+      <description>Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, rea...</description>
+      <link>https://arxiv.org/abs/2612.16851</link>
+      <guid>https://arxiv.org/abs/2612.16851#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval (2026-12-14)</title>
+      <description>Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existi...</description>
+      <link>https://arxiv.org/abs/2612.17335</link>
+      <guid>https://arxiv.org/abs/2612.17335#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Agentic Video Motion Editing with Point Tracks (2026-12-14)</title>
+      <description>Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...</description>
+      <link>https://arxiv.org/abs/2612.17336</link>
+      <guid>https://arxiv.org/abs/2612.17336#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance (2026-12-13)</title>
@@ -405,76 +475,6 @@
       <link>http://arxiv.org/abs/2612.12986v1</link>
       <guid>http://arxiv.org/abs/2612.12986v1#2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds (2026-12-08)</title>
-      <description>For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers t...</description>
-      <link>https://arxiv.org/abs/2612.11222</link>
-      <guid>https://arxiv.org/abs/2612.11222#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 LoopMax: Aggressive Speculative Decoding for Looped Transformers (2026-12-08)</title>
-      <description>Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher ...</description>
-      <link>https://arxiv.org/abs/2612.11533</link>
-      <guid>https://arxiv.org/abs/2612.11533#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer (2026-12-08)</title>
-      <description>Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations ...</description>
-      <link>https://arxiv.org/abs/2612.11007</link>
-      <guid>https://arxiv.org/abs/2612.11007#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots (2026-12-08)</title>
-      <description>Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robo...</description>
-      <link>https://arxiv.org/abs/2612.02290</link>
-      <guid>https://arxiv.org/abs/2612.02290#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation (2026-12-08)</title>
-      <description>Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generat...</description>
-      <link>https://arxiv.org/abs/2612.10531</link>
-      <guid>https://arxiv.org/abs/2612.10531#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Nanolize Code with Agents (2026-12-08)</title>
-      <description>Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, l...</description>
-      <link>https://arxiv.org/abs/2612.10354</link>
-      <guid>https://arxiv.org/abs/2612.10354#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons? (2026-12-08)</title>
-      <description>We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algo...</description>
-      <link>https://arxiv.org/abs/2612.10884</link>
-      <guid>https://arxiv.org/abs/2612.10884#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild (2026-12-08)</title>
-      <description>Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na...</description>
-      <link>https://arxiv.org/abs/2612.11709</link>
-      <guid>https://arxiv.org/abs/2612.11709#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration (2026-12-08)</title>
-      <description>Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant ...</description>
-      <link>https://arxiv.org/abs/2612.10424</link>
-      <guid>https://arxiv.org/abs/2612.10424#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding (2026-12-08)</title>
-      <description>Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac...</description>
-      <link>http://arxiv.org/abs/2612.11687v1</link>
-      <guid>http://arxiv.org/abs/2612.11687v1#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
