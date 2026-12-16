@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W51 (2026-12-09 ~ 2026-12-15)</title>
@@ -132,6 +132,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Multi-Agent Differentiable Simulators (2026-12-16)</title>
+      <description>Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (...</description>
+      <link>http://arxiv.org/abs/2612.22657v1</link>
+      <guid>http://arxiv.org/abs/2612.22657v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination (2026-12-16)</title>
+      <description>LLM agents coordinating for users hold private constraints and costs, yet avoiding literal private disclosures can hide that one feasible choice is far costlier than another. We test whether qualitati...</description>
+      <link>http://arxiv.org/abs/2612.21786v1</link>
+      <guid>http://arxiv.org/abs/2612.21786v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention (2026-12-16)</title>
+      <description>Most LLM agents remain reactive: they act only after an explicit instruction. A proactive agent must instead decide, before the user asks, both when to intervene (When-to-Assist) and what help to prov...</description>
+      <link>http://arxiv.org/abs/2612.21785v1</link>
+      <guid>http://arxiv.org/abs/2612.21785v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory (2026-12-16)</title>
+      <description>Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, ...</description>
+      <link>http://arxiv.org/abs/2612.21492v1</link>
+      <guid>http://arxiv.org/abs/2612.21492v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots (2026-12-16)</title>
+      <description>Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act...</description>
+      <link>http://arxiv.org/abs/2612.22959v1</link>
+      <guid>http://arxiv.org/abs/2612.22959v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo (2026-12-16)</title>
+      <description>Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-...</description>
+      <link>http://arxiv.org/abs/2612.22933v1</link>
+      <guid>http://arxiv.org/abs/2612.22933v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems (2026-12-16)</title>
+      <description>Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through i...</description>
+      <link>http://arxiv.org/abs/2612.22815v1</link>
+      <guid>http://arxiv.org/abs/2612.22815v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Operator Language Model: a world model of PDEs with the precision of numerical solvers (2026-12-16)</title>
+      <description>Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these for...</description>
+      <link>http://arxiv.org/abs/2612.22806v1</link>
+      <guid>http://arxiv.org/abs/2612.22806v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution (2026-12-16)</title>
+      <description>LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task descrip...</description>
+      <link>http://arxiv.org/abs/2612.22756v1</link>
+      <guid>http://arxiv.org/abs/2612.22756v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset (2026-12-16)</title>
+      <description>Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we prese...</description>
+      <link>http://arxiv.org/abs/2612.22690v1</link>
+      <guid>http://arxiv.org/abs/2612.22690v1#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (2026-12-14)</title>
@@ -412,76 +482,6 @@
       <link>http://arxiv.org/abs/2612.15038v1</link>
       <guid>http://arxiv.org/abs/2612.15038v1#2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model (2026-12-10)</title>
-      <description>A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead...</description>
-      <link>https://arxiv.org/abs/2612.12517</link>
-      <guid>https://arxiv.org/abs/2612.12517#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion (2026-12-10)</title>
-      <description>Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that ...</description>
-      <link>https://arxiv.org/abs/2612.13005</link>
-      <guid>https://arxiv.org/abs/2612.13005#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On (2026-12-10)</title>
-      <description>Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ...</description>
-      <link>https://arxiv.org/abs/2612.13700</link>
-      <guid>https://arxiv.org/abs/2612.13700#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer (2026-12-10)</title>
-      <description>Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Dif...</description>
-      <link>https://arxiv.org/abs/2612.12225</link>
-      <guid>https://arxiv.org/abs/2612.12225#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents (2026-12-10)</title>
-      <description>As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...</description>
-      <link>https://arxiv.org/abs/2612.13675</link>
-      <guid>https://arxiv.org/abs/2612.13675#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 RiboLoop: A parameter-efficient and interpretable RNA foundation Model (2026-12-10)</title>
-      <description>RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains ...</description>
-      <link>https://arxiv.org/abs/2612.12434</link>
-      <guid>https://arxiv.org/abs/2612.12434#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 What Memory Do World Models Need? (2026-12-10)</title>
-      <description>Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To...</description>
-      <link>https://arxiv.org/abs/2612.13504</link>
-      <guid>https://arxiv.org/abs/2612.13504#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 OfficeRL: Training Office-Editing Agents via Verified Task Synthesis (2026-12-10)</title>
-      <description>Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused larg...</description>
-      <link>http://arxiv.org/abs/2612.13448v1</link>
-      <guid>http://arxiv.org/abs/2612.13448v1#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 OpticsLab: Can LLM Agents Run Laboratory Experiments? (2026-12-10)</title>
-      <description>Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Proble...</description>
-      <link>http://arxiv.org/abs/2612.13082v1</link>
-      <guid>http://arxiv.org/abs/2612.13082v1#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data (2026-12-10)</title>
-      <description>Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Au...</description>
-      <link>http://arxiv.org/abs/2612.12986v1</link>
-      <guid>http://arxiv.org/abs/2612.12986v1#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
