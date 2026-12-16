@@ -134,73 +134,73 @@
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 Multi-Agent Differentiable Simulators (2026-12-16)</title>
-      <description>Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (...</description>
-      <link>http://arxiv.org/abs/2612.22657v1</link>
-      <guid>http://arxiv.org/abs/2612.22657v1#2026-12-16</guid>
+      <title>📄 AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue (2026-12-16)</title>
+      <description>Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams t...</description>
+      <link>https://arxiv.org/abs/2612.11004</link>
+      <guid>https://arxiv.org/abs/2612.11004#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination (2026-12-16)</title>
-      <description>LLM agents coordinating for users hold private constraints and costs, yet avoiding literal private disclosures can hide that one feasible choice is far costlier than another. We test whether qualitati...</description>
-      <link>http://arxiv.org/abs/2612.21786v1</link>
-      <guid>http://arxiv.org/abs/2612.21786v1#2026-12-16</guid>
+      <title>📄 Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation (2026-12-16)</title>
+      <description>Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and in...</description>
+      <link>https://arxiv.org/abs/2612.24800</link>
+      <guid>https://arxiv.org/abs/2612.24800#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention (2026-12-16)</title>
-      <description>Most LLM agents remain reactive: they act only after an explicit instruction. A proactive agent must instead decide, before the user asks, both when to intervene (When-to-Assist) and what help to prov...</description>
-      <link>http://arxiv.org/abs/2612.21785v1</link>
-      <guid>http://arxiv.org/abs/2612.21785v1#2026-12-16</guid>
+      <title>📄 Finding scientific opportunities for artificial intelligence (2026-12-16)</title>
+      <description>Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Scien...</description>
+      <link>https://arxiv.org/abs/2612.23625</link>
+      <guid>https://arxiv.org/abs/2612.23625#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory (2026-12-16)</title>
-      <description>Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, ...</description>
-      <link>http://arxiv.org/abs/2612.21492v1</link>
-      <guid>http://arxiv.org/abs/2612.21492v1#2026-12-16</guid>
+      <title>📄 Hierarchical Policy Learning for Dexterous Manipulation: Status and Future (2026-12-16)</title>
+      <description>Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for gene...</description>
+      <link>https://arxiv.org/abs/2612.24999</link>
+      <guid>https://arxiv.org/abs/2612.24999#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots (2026-12-16)</title>
-      <description>Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act...</description>
-      <link>http://arxiv.org/abs/2612.22959v1</link>
-      <guid>http://arxiv.org/abs/2612.22959v1#2026-12-16</guid>
+      <title>📄 AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents (2026-12-16)</title>
+      <description>Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based functional checkers often return only sparse verdicts. Domain-specific an...</description>
+      <link>http://arxiv.org/abs/2612.23942v1</link>
+      <guid>http://arxiv.org/abs/2612.23942v1#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo (2026-12-16)</title>
-      <description>Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-...</description>
-      <link>http://arxiv.org/abs/2612.22933v1</link>
-      <guid>http://arxiv.org/abs/2612.22933v1#2026-12-16</guid>
+      <title>📄 FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory (2026-12-16)</title>
+      <description>We propose $\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys....</description>
+      <link>http://arxiv.org/abs/2612.23709v1</link>
+      <guid>http://arxiv.org/abs/2612.23709v1#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems (2026-12-16)</title>
-      <description>Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through i...</description>
-      <link>http://arxiv.org/abs/2612.22815v1</link>
-      <guid>http://arxiv.org/abs/2612.22815v1#2026-12-16</guid>
+      <title>📄 When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces (2026-12-16)</title>
+      <description>Debugging an LLM agent means reading traces that hold personal data, and the redaction pipeline decides what the debugger can still see. We compare ten redaction views of agent traces on diagnosis and...</description>
+      <link>http://arxiv.org/abs/2612.23685v1</link>
+      <guid>http://arxiv.org/abs/2612.23685v1#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 Operator Language Model: a world model of PDEs with the precision of numerical solvers (2026-12-16)</title>
-      <description>Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these for...</description>
-      <link>http://arxiv.org/abs/2612.22806v1</link>
-      <guid>http://arxiv.org/abs/2612.22806v1#2026-12-16</guid>
+      <title>📄 NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data (2026-12-16)</title>
+      <description>Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present ...</description>
+      <link>http://arxiv.org/abs/2612.23422v1</link>
+      <guid>http://arxiv.org/abs/2612.23422v1#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution (2026-12-16)</title>
-      <description>LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task descrip...</description>
-      <link>http://arxiv.org/abs/2612.22756v1</link>
-      <guid>http://arxiv.org/abs/2612.22756v1#2026-12-16</guid>
+      <title>📄 TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding (2026-12-16)</title>
+      <description>Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictabilit...</description>
+      <link>https://arxiv.org/abs/2612.24502</link>
+      <guid>https://arxiv.org/abs/2612.24502#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>📄 MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset (2026-12-16)</title>
-      <description>Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we prese...</description>
-      <link>http://arxiv.org/abs/2612.22690v1</link>
-      <guid>http://arxiv.org/abs/2612.22690v1#2026-12-16</guid>
+      <title>📄 Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video (2026-12-16)</title>
+      <description>Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with ...</description>
+      <link>https://arxiv.org/abs/2612.24835</link>
+      <guid>https://arxiv.org/abs/2612.24835#2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
