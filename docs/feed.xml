@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W51 (2026-12-09 ~ 2026-12-15)</title>
@@ -132,6 +132,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation (2026-12-17)</title>
+      <description>We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from t...</description>
+      <link>https://arxiv.org/abs/2612.25958</link>
+      <guid>https://arxiv.org/abs/2612.25958#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation (2026-12-17)</title>
+      <description>Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressi...</description>
+      <link>https://arxiv.org/abs/2612.26075</link>
+      <guid>https://arxiv.org/abs/2612.26075#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 AuraWorld: An Agent Harness for Self-Evolving Code to World (2026-12-17)</title>
+      <description>In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, ...</description>
+      <link>https://arxiv.org/abs/2612.26709</link>
+      <guid>https://arxiv.org/abs/2612.26709#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation (2026-12-17)</title>
+      <description>Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is...</description>
+      <link>https://arxiv.org/abs/2612.26190</link>
+      <guid>https://arxiv.org/abs/2612.26190#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities? (2026-12-17)</title>
+      <description>Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically...</description>
+      <link>https://arxiv.org/abs/2612.26079</link>
+      <guid>https://arxiv.org/abs/2612.26079#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning (2026-12-17)</title>
+      <description>Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems....</description>
+      <link>http://arxiv.org/abs/2612.26870v1</link>
+      <guid>http://arxiv.org/abs/2612.26870v1#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Aligning scientific language-model agents at methodological decision points (2026-12-17)</title>
+      <description>Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls f...</description>
+      <link>http://arxiv.org/abs/2612.25625v1</link>
+      <guid>http://arxiv.org/abs/2612.25625v1#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Learning Latent Specifications from Structural Peers (2026-12-17)</title>
+      <description>Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their int...</description>
+      <link>http://arxiv.org/abs/2612.25449v1</link>
+      <guid>http://arxiv.org/abs/2612.25449v1#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics (2026-12-17)</title>
+      <description>Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth. A model of their outputs must cap...</description>
+      <link>http://arxiv.org/abs/2612.25370v1</link>
+      <guid>http://arxiv.org/abs/2612.25370v1#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing (2026-12-17)</title>
+      <description>Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each...</description>
+      <link>https://arxiv.org/abs/2612.26249</link>
+      <guid>https://arxiv.org/abs/2612.26249#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue (2026-12-16)</title>
@@ -412,76 +482,6 @@
       <link>http://arxiv.org/abs/2612.16607v1</link>
       <guid>http://arxiv.org/abs/2612.16607v1#2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Multiplicity Amnesia and Paralysis in LLM Data Agents (2026-12-11)</title>
-      <description>LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (mu...</description>
-      <link>http://arxiv.org/abs/2612.15333v1</link>
-      <guid>http://arxiv.org/abs/2612.15333v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection (2026-12-11)</title>
-      <description>Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box pr...</description>
-      <link>http://arxiv.org/abs/2612.15425v1</link>
-      <guid>http://arxiv.org/abs/2612.15425v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail (2026-12-11)</title>
-      <description>Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio...</description>
-      <link>http://arxiv.org/abs/2612.15411v1</link>
-      <guid>http://arxiv.org/abs/2612.15411v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups (2026-12-11)</title>
-      <description>Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation...</description>
-      <link>http://arxiv.org/abs/2612.15369v1</link>
-      <guid>http://arxiv.org/abs/2612.15369v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation (2026-12-11)</title>
-      <description>Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Exist...</description>
-      <link>http://arxiv.org/abs/2612.15364v1</link>
-      <guid>http://arxiv.org/abs/2612.15364v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play (2026-12-11)</title>
-      <description>Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand du...</description>
-      <link>http://arxiv.org/abs/2612.15329v1</link>
-      <guid>http://arxiv.org/abs/2612.15329v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Cooperation Bench: Tools Are Easy, People Are Hard (2026-12-11)</title>
-      <description>An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafti...</description>
-      <link>http://arxiv.org/abs/2612.15271v1</link>
-      <guid>http://arxiv.org/abs/2612.15271v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Fairness in Cooperative Coevolution: Ownership, Order, and Share (2026-12-11)</title>
-      <description>Many complex optimization problems decompose into coupled subproblems, and cooperative coevolution (CC) exploits this structure through decomposition and resource allocation. Contribution-based CC fav...</description>
-      <link>http://arxiv.org/abs/2612.15159v1</link>
-      <guid>http://arxiv.org/abs/2612.15159v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents (2026-12-11)</title>
-      <description>Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon mu...</description>
-      <link>http://arxiv.org/abs/2612.15113v1</link>
-      <guid>http://arxiv.org/abs/2612.15113v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG (2026-12-11)</title>
-      <description>Knowledge-graph-augmented RAG (KG-RAG) connects information across documents through entity--relation graphs, providing a natural mechanism for recovering evidence chains in multi-hop QA. However, exi...</description>
-      <link>http://arxiv.org/abs/2612.15038v1</link>
-      <guid>http://arxiv.org/abs/2612.15038v1#2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
