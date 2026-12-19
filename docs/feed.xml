@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W51 (2026-12-09 ~ 2026-12-15)</title>
@@ -132,6 +132,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems? (2026-12-19)</title>
+      <description>Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study auton...</description>
+      <link>https://arxiv.org/abs/2612.29408</link>
+      <guid>https://arxiv.org/abs/2612.29408#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 In-Context Learning as a Rehearsal of Recovery for Depth Pruning (2026-12-19)</title>
+      <description>Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally dam...</description>
+      <link>https://arxiv.org/abs/2612.29360</link>
+      <guid>https://arxiv.org/abs/2612.29360#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Modelling Templates: an open, object-oriented modelling language for engineers and agents (2026-12-19)</title>
+      <description>Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle manageme...</description>
+      <link>http://arxiv.org/abs/2612.29043v1</link>
+      <guid>http://arxiv.org/abs/2612.29043v1#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Generative Verification of Evolving Code States for Early Feedback and RL Rewards (2026-12-19)</title>
+      <description>Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learnin...</description>
+      <link>https://arxiv.org/abs/2612.29253</link>
+      <guid>https://arxiv.org/abs/2612.29253#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Benchmarking Embodied Fluid Intelligence (2026-12-19)</title>
+      <description>We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional e...</description>
+      <link>https://arxiv.org/abs/2612.29393</link>
+      <guid>https://arxiv.org/abs/2612.29393#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models (2026-12-19)</title>
+      <description>In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input...</description>
+      <link>https://arxiv.org/abs/2612.29446</link>
+      <guid>https://arxiv.org/abs/2612.29446#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Joint Discrete Diffusion (2026-12-19)</title>
+      <description>Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...</description>
+      <link>https://arxiv.org/abs/2612.29437</link>
+      <guid>https://arxiv.org/abs/2612.29437#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden (2026-12-19)</title>
+      <description>About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trig...</description>
+      <link>https://arxiv.org/abs/2612.29300</link>
+      <guid>https://arxiv.org/abs/2612.29300#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation (2026-12-19)</title>
+      <description>Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan...</description>
+      <link>https://arxiv.org/abs/2612.29327</link>
+      <guid>https://arxiv.org/abs/2612.29327#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PhyState: From RGB to Physics-Grounded 4D Latent World Models (2026-12-19)</title>
+      <description>We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they...</description>
+      <link>https://arxiv.org/abs/2612.28870</link>
+      <guid>https://arxiv.org/abs/2612.28870#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence (2026-12-18)</title>
@@ -412,76 +482,6 @@
       <link>https://arxiv.org/abs/2612.17336</link>
       <guid>https://arxiv.org/abs/2612.17336#2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance (2026-12-13)</title>
-      <description>Shadow AI is often characterised as an extension of Shadow IT, yet it remains unclear whether the assumptions, risks, and governance controls developed for Shadow IT adequately apply to the unauthoris...</description>
-      <link>http://arxiv.org/abs/2612.16546v1</link>
-      <guid>http://arxiv.org/abs/2612.16546v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling (2026-12-13)</title>
-      <description>As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and pri...</description>
-      <link>http://arxiv.org/abs/2612.16509v1</link>
-      <guid>http://arxiv.org/abs/2612.16509v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins (2026-12-13)</title>
-      <description>As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and pri...</description>
-      <link>http://arxiv.org/abs/2612.16502v1</link>
-      <guid>http://arxiv.org/abs/2612.16502v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents (2026-12-13)</title>
-      <description>LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time ...</description>
-      <link>http://arxiv.org/abs/2612.16400v1</link>
-      <guid>http://arxiv.org/abs/2612.16400v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions (2026-12-13)</title>
-      <description>Large Language Model agents increasingly collaborate on complex tasks by passing information through handoffs. To manage strict context limits, agents typically condense accumulated evidence into summ...</description>
-      <link>http://arxiv.org/abs/2612.16320v1</link>
-      <guid>http://arxiv.org/abs/2612.16320v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance (2026-12-13)</title>
-      <description>The shift from reactive Generative AI models to autonomous Agentic AI offers a fundamental change in Information Systems practice. This is also adopted in high-stakes Financial Risk Compliance operati...</description>
-      <link>http://arxiv.org/abs/2612.16198v1</link>
-      <guid>http://arxiv.org/abs/2612.16198v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems (2026-12-13)</title>
-      <description>Large language model-based multi-agent systems (LLM-MAS) improve reasoning through structured exchanges of answers, critiques, and revisions, with communication topologies determining how information ...</description>
-      <link>http://arxiv.org/abs/2612.16188v1</link>
-      <guid>http://arxiv.org/abs/2612.16188v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation (2026-12-13)</title>
-      <description>Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often ...</description>
-      <link>http://arxiv.org/abs/2612.16149v1</link>
-      <guid>http://arxiv.org/abs/2612.16149v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models (2026-12-13)</title>
-      <description>Constructing medical knowledge graphs (KGs) from textual corpora is important for clinical applications. However, existing methods present two major limitations: (1) heavy reliance on manual annotatio...</description>
-      <link>http://arxiv.org/abs/2612.16005v1</link>
-      <guid>http://arxiv.org/abs/2612.16005v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Agentic Skill Attribution via Causal Graph Discovery (2026-12-13)</title>
-      <description>As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These document...</description>
-      <link>http://arxiv.org/abs/2612.15898v1</link>
-      <guid>http://arxiv.org/abs/2612.15898v1#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
