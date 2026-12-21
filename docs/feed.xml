@@ -8,6 +8,13 @@
     <lastBuildDate>Mon, 21 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>📊 Weekly roundup 2026-W52 (2026-12-15 ~ 2026-12-21)</title>
+      <description>Top 15 of the last 7 days by heat: WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence; Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation; Delta3R: Delta Memory for Streaming 3D Reconstruction; COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks; AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?…</description>
+      <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W52.html</link>
+      <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W52.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>📊 Weekly roundup 2026-W51 (2026-12-09 ~ 2026-12-15)</title>
       <description>Top 15 of the last 7 days by heat: 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications; PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent; Understanding and Harnessing Latent Knowledge in Large Foundation Models; Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model; Code as Pixels: Language Model Programs for Better Image Diffusion…</description>
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W51.html</link>
