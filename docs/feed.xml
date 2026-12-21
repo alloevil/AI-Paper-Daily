@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W51 (2026-12-09 ~ 2026-12-15)</title>
@@ -132,6 +132,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Delta3R: Delta Memory for Streaming 3D Reconstruction (2026-12-21)</title>
+      <description>Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and pe...</description>
+      <link>https://arxiv.org/abs/2612.31363</link>
+      <guid>https://arxiv.org/abs/2612.31363#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards? (2026-12-21)</title>
+      <description>While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to ...</description>
+      <link>https://arxiv.org/abs/2612.31262</link>
+      <guid>https://arxiv.org/abs/2612.31262#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention (2026-12-21)</title>
+      <description>Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global atten...</description>
+      <link>https://arxiv.org/abs/2612.30758</link>
+      <guid>https://arxiv.org/abs/2612.30758#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (2026-12-21)</title>
+      <description>Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This des...</description>
+      <link>https://arxiv.org/abs/2612.30448</link>
+      <guid>https://arxiv.org/abs/2612.30448#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression (2026-12-21)</title>
+      <description>Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data...</description>
+      <link>http://arxiv.org/abs/2612.31030v1</link>
+      <guid>http://arxiv.org/abs/2612.31030v1#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs (2026-12-21)</title>
+      <description>Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verifica...</description>
+      <link>http://arxiv.org/abs/2612.30879v1</link>
+      <guid>http://arxiv.org/abs/2612.30879v1#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments (2026-12-21)</title>
+      <description>In online Customer Service Automation, the evaluation of Large Language Models (LLMs)-based Agentic AI systems remains a critical challenge due to the lack of interactive environments that capture rea...</description>
+      <link>http://arxiv.org/abs/2612.30753v1</link>
+      <guid>http://arxiv.org/abs/2612.30753v1#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Cloning Atari Worlds: Learning Games in the Weights (2026-12-21)</title>
+      <description>Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and ...</description>
+      <link>https://arxiv.org/abs/2612.13841</link>
+      <guid>https://arxiv.org/abs/2612.13841#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging (2026-12-21)</title>
+      <description>Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We inve...</description>
+      <link>https://arxiv.org/abs/2612.30467</link>
+      <guid>https://arxiv.org/abs/2612.30467#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (2026-12-21)</title>
+      <description>Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific...</description>
+      <link>https://arxiv.org/abs/2612.30215</link>
+      <guid>https://arxiv.org/abs/2612.30215#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 AMoMo: The Future as a Query for World Motion Models (2026-12-20)</title>
@@ -412,76 +482,6 @@
       <link>https://arxiv.org/abs/2612.26249</link>
       <guid>https://arxiv.org/abs/2612.26249#2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue (2026-12-16)</title>
-      <description>Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams t...</description>
-      <link>https://arxiv.org/abs/2612.11004</link>
-      <guid>https://arxiv.org/abs/2612.11004#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation (2026-12-16)</title>
-      <description>Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and in...</description>
-      <link>https://arxiv.org/abs/2612.24800</link>
-      <guid>https://arxiv.org/abs/2612.24800#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Finding scientific opportunities for artificial intelligence (2026-12-16)</title>
-      <description>Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Scien...</description>
-      <link>https://arxiv.org/abs/2612.23625</link>
-      <guid>https://arxiv.org/abs/2612.23625#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Hierarchical Policy Learning for Dexterous Manipulation: Status and Future (2026-12-16)</title>
-      <description>Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for gene...</description>
-      <link>https://arxiv.org/abs/2612.24999</link>
-      <guid>https://arxiv.org/abs/2612.24999#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents (2026-12-16)</title>
-      <description>Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based functional checkers often return only sparse verdicts. Domain-specific an...</description>
-      <link>http://arxiv.org/abs/2612.23942v1</link>
-      <guid>http://arxiv.org/abs/2612.23942v1#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory (2026-12-16)</title>
-      <description>We propose $\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys....</description>
-      <link>http://arxiv.org/abs/2612.23709v1</link>
-      <guid>http://arxiv.org/abs/2612.23709v1#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces (2026-12-16)</title>
-      <description>Debugging an LLM agent means reading traces that hold personal data, and the redaction pipeline decides what the debugger can still see. We compare ten redaction views of agent traces on diagnosis and...</description>
-      <link>http://arxiv.org/abs/2612.23685v1</link>
-      <guid>http://arxiv.org/abs/2612.23685v1#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data (2026-12-16)</title>
-      <description>Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present ...</description>
-      <link>http://arxiv.org/abs/2612.23422v1</link>
-      <guid>http://arxiv.org/abs/2612.23422v1#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding (2026-12-16)</title>
-      <description>Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictabilit...</description>
-      <link>https://arxiv.org/abs/2612.24502</link>
-      <guid>https://arxiv.org/abs/2612.24502#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video (2026-12-16)</title>
-      <description>Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with ...</description>
-      <link>https://arxiv.org/abs/2612.24835</link>
-      <guid>https://arxiv.org/abs/2612.24835#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
