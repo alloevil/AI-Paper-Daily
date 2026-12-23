@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W52 (2026-12-15 ~ 2026-12-21)</title>
@@ -139,6 +139,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WorkX: A Privacy-first and Cost-efficient AI Assistant (2026-12-23)</title>
+      <description>As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-devi...</description>
+      <link>https://arxiv.org/abs/2612.36899</link>
+      <guid>https://arxiv.org/abs/2612.36899#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE (2026-12-23)</title>
+      <description>Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...</description>
+      <link>https://arxiv.org/abs/2612.37744</link>
+      <guid>https://arxiv.org/abs/2612.37744#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Looping Can Improve LLM Self-Assessment (2026-12-23)</title>
+      <description>Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self...</description>
+      <link>https://arxiv.org/abs/2612.36998</link>
+      <guid>https://arxiv.org/abs/2612.36998#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 RwR: Reconstructing High-Resolution Features without Reconstruction Loss (2026-12-23)</title>
+      <description>Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. He...</description>
+      <link>https://arxiv.org/abs/2612.36271</link>
+      <guid>https://arxiv.org/abs/2612.36271#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (2026-12-23)</title>
+      <description>We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from unive...</description>
+      <link>https://arxiv.org/abs/2612.37602</link>
+      <guid>https://arxiv.org/abs/2612.37602#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 VOVR: Effective Vision-Only Video Restoration (2026-12-23)</title>
+      <description>Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visu...</description>
+      <link>https://arxiv.org/abs/2612.37737</link>
+      <guid>https://arxiv.org/abs/2612.37737#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Scene-to-Scene Translation in 3D with Video Generative Priors (2026-12-23)</title>
+      <description>Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unifi...</description>
+      <link>https://arxiv.org/abs/2612.36757</link>
+      <guid>https://arxiv.org/abs/2612.36757#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Mira-Action: Canonical Visual Action Maps for Robotic World Models (2026-12-23)</title>
+      <description>Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We i...</description>
+      <link>https://arxiv.org/abs/2612.36781</link>
+      <guid>https://arxiv.org/abs/2612.36781#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation (2026-12-23)</title>
+      <description>On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-special...</description>
+      <link>https://arxiv.org/abs/2612.36522</link>
+      <guid>https://arxiv.org/abs/2612.36522#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents (2026-12-23)</title>
+      <description>Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fail...</description>
+      <link>http://arxiv.org/abs/2612.36512v1</link>
+      <guid>http://arxiv.org/abs/2612.36512v1#2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Self-Managing Agent Teams Achieve Collective Intelligence (2026-12-22)</title>
@@ -419,76 +489,6 @@
       <link>https://arxiv.org/abs/2612.28870</link>
       <guid>https://arxiv.org/abs/2612.28870#2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence (2026-12-18)</title>
-      <description>World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Y...</description>
-      <link>https://arxiv.org/abs/2612.29238</link>
-      <guid>https://arxiv.org/abs/2612.29238#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks (2026-12-18)</title>
-      <description>Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and la...</description>
-      <link>https://arxiv.org/abs/2612.27404</link>
-      <guid>https://arxiv.org/abs/2612.27404#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PEAR-Go: Learning to Use Robots Efficiently (2026-12-18)</title>
-      <description>Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitat...</description>
-      <link>https://arxiv.org/abs/2612.29072</link>
-      <guid>https://arxiv.org/abs/2612.29072#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices (2026-12-18)</title>
-      <description>Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the ...</description>
-      <link>https://arxiv.org/abs/2612.29160</link>
-      <guid>https://arxiv.org/abs/2612.29160#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Recurva: Explicit Recursive Self-Improvement via Nested Loops (2026-12-18)</title>
-      <description>Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive...</description>
-      <link>https://arxiv.org/abs/2612.29132</link>
-      <guid>https://arxiv.org/abs/2612.29132#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction (2026-12-18)</title>
-      <description>In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behav...</description>
-      <link>https://arxiv.org/abs/2612.29005</link>
-      <guid>https://arxiv.org/abs/2612.29005#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 RoboForcing: Streaming Action-Conditioned World Models across Embodiments (2026-12-18)</title>
-      <description>Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these m...</description>
-      <link>https://arxiv.org/abs/2612.28590</link>
-      <guid>https://arxiv.org/abs/2612.28590#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising (2026-12-18)</title>
-      <description>Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computati...</description>
-      <link>https://arxiv.org/abs/2612.29037</link>
-      <guid>https://arxiv.org/abs/2612.29037#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching (2026-12-18)</title>
-      <description>Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns ...</description>
-      <link>https://arxiv.org/abs/2612.29130</link>
-      <guid>https://arxiv.org/abs/2612.29130#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction (2026-12-18)</title>
-      <description>Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. ...</description>
-      <link>https://arxiv.org/abs/2612.28983</link>
-      <guid>https://arxiv.org/abs/2612.28983#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
