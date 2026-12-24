@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W52 (2026-12-15 ~ 2026-12-21)</title>
@@ -139,6 +139,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence (2026-12-24)</title>
+      <description>As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure saf...</description>
+      <link>https://arxiv.org/abs/2612.39625</link>
+      <guid>https://arxiv.org/abs/2612.39625#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model (2026-12-24)</title>
+      <description>Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment...</description>
+      <link>https://arxiv.org/abs/2612.38306</link>
+      <guid>https://arxiv.org/abs/2612.38306#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (2026-12-24)</title>
+      <description>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex...</description>
+      <link>https://arxiv.org/abs/2612.39766</link>
+      <guid>https://arxiv.org/abs/2612.39766#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 See2Work: Benchmarking Working Agents in Realistic Visual Workspaces (2026-12-24)</title>
+      <description>AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent respon...</description>
+      <link>https://arxiv.org/abs/2612.39200</link>
+      <guid>https://arxiv.org/abs/2612.39200#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS (2026-12-24)</title>
+      <description>Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply...</description>
+      <link>https://arxiv.org/abs/2612.38455</link>
+      <guid>https://arxiv.org/abs/2612.38455#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 JevBot: Embodied Decision Models as Efficient Robot-Use Agents (2026-12-24)</title>
+      <description>Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reaso...</description>
+      <link>https://arxiv.org/abs/2612.38446</link>
+      <guid>https://arxiv.org/abs/2612.38446#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Imagining: Text-Only Training for Streaming Omni-Modal Interaction (2026-12-24)</title>
+      <description>A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to ...</description>
+      <link>https://arxiv.org/abs/2612.38500</link>
+      <guid>https://arxiv.org/abs/2612.38500#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents (2026-12-24)</title>
+      <description>Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module test...</description>
+      <link>http://arxiv.org/abs/2612.39541v1</link>
+      <guid>http://arxiv.org/abs/2612.39541v1#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents (2026-12-24)</title>
+      <description>Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produ...</description>
+      <link>http://arxiv.org/abs/2612.38940v1</link>
+      <guid>http://arxiv.org/abs/2612.38940v1#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium? (2026-12-24)</title>
+      <description>An LLM agent in a game can pay for extra samples and combine them into one decision. We ask how many samples it needs, and how to combine them, when the equilibrium is mixed. Both depend on the distri...</description>
+      <link>http://arxiv.org/abs/2612.38412v1</link>
+      <guid>http://arxiv.org/abs/2612.38412v1#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 WorkX: A Privacy-first and Cost-efficient AI Assistant (2026-12-23)</title>
@@ -419,76 +489,6 @@
       <link>http://arxiv.org/abs/2612.28888v1</link>
       <guid>http://arxiv.org/abs/2612.28888v1#2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems? (2026-12-19)</title>
-      <description>Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study auton...</description>
-      <link>https://arxiv.org/abs/2612.29408</link>
-      <guid>https://arxiv.org/abs/2612.29408#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 In-Context Learning as a Rehearsal of Recovery for Depth Pruning (2026-12-19)</title>
-      <description>Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally dam...</description>
-      <link>https://arxiv.org/abs/2612.29360</link>
-      <guid>https://arxiv.org/abs/2612.29360#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Modelling Templates: an open, object-oriented modelling language for engineers and agents (2026-12-19)</title>
-      <description>Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle manageme...</description>
-      <link>http://arxiv.org/abs/2612.29043v1</link>
-      <guid>http://arxiv.org/abs/2612.29043v1#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Generative Verification of Evolving Code States for Early Feedback and RL Rewards (2026-12-19)</title>
-      <description>Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learnin...</description>
-      <link>https://arxiv.org/abs/2612.29253</link>
-      <guid>https://arxiv.org/abs/2612.29253#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Benchmarking Embodied Fluid Intelligence (2026-12-19)</title>
-      <description>We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional e...</description>
-      <link>https://arxiv.org/abs/2612.29393</link>
-      <guid>https://arxiv.org/abs/2612.29393#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models (2026-12-19)</title>
-      <description>In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input...</description>
-      <link>https://arxiv.org/abs/2612.29446</link>
-      <guid>https://arxiv.org/abs/2612.29446#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Joint Discrete Diffusion (2026-12-19)</title>
-      <description>Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...</description>
-      <link>https://arxiv.org/abs/2612.29437</link>
-      <guid>https://arxiv.org/abs/2612.29437#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden (2026-12-19)</title>
-      <description>About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trig...</description>
-      <link>https://arxiv.org/abs/2612.29300</link>
-      <guid>https://arxiv.org/abs/2612.29300#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation (2026-12-19)</title>
-      <description>Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan...</description>
-      <link>https://arxiv.org/abs/2612.29327</link>
-      <guid>https://arxiv.org/abs/2612.29327#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PhyState: From RGB to Physics-Grounded 4D Latent World Models (2026-12-19)</title>
-      <description>We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they...</description>
-      <link>https://arxiv.org/abs/2612.28870</link>
-      <guid>https://arxiv.org/abs/2612.28870#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
