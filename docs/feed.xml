@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W52 (2026-12-15 ~ 2026-12-21)</title>
@@ -139,6 +139,62 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases (2026-12-26)</title>
+      <description>Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty...</description>
+      <link>http://arxiv.org/abs/2612.41423v1</link>
+      <guid>http://arxiv.org/abs/2612.41423v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses (2026-12-26)</title>
+      <description>A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ...</description>
+      <link>http://arxiv.org/abs/2612.41397v1</link>
+      <guid>http://arxiv.org/abs/2612.41397v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents (2026-12-26)</title>
+      <description>Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex...</description>
+      <link>http://arxiv.org/abs/2612.41368v1</link>
+      <guid>http://arxiv.org/abs/2612.41368v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It (2026-12-26)</title>
+      <description>We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monit...</description>
+      <link>http://arxiv.org/abs/2612.41276v1</link>
+      <guid>http://arxiv.org/abs/2612.41276v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Evolving Agent Expertise from Conversational Feedback (2026-12-26)</title>
+      <description>Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is diffic...</description>
+      <link>http://arxiv.org/abs/2612.41207v1</link>
+      <guid>http://arxiv.org/abs/2612.41207v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design (2026-12-26)</title>
+      <description>Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally as...</description>
+      <link>http://arxiv.org/abs/2612.40937v1</link>
+      <guid>http://arxiv.org/abs/2612.40937v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities (2026-12-26)</title>
+      <description>Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances...</description>
+      <link>http://arxiv.org/abs/2612.40836v1</link>
+      <guid>http://arxiv.org/abs/2612.40836v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution (2026-12-26)</title>
+      <description>The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent'...</description>
+      <link>http://arxiv.org/abs/2612.40763v1</link>
+      <guid>http://arxiv.org/abs/2612.40763v1#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (2026-12-25)</title>
@@ -432,62 +488,6 @@
       <description>While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to ...</description>
       <link>https://arxiv.org/abs/2612.31262</link>
       <guid>https://arxiv.org/abs/2612.31262#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention (2026-12-21)</title>
-      <description>Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global atten...</description>
-      <link>https://arxiv.org/abs/2612.30758</link>
-      <guid>https://arxiv.org/abs/2612.30758#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (2026-12-21)</title>
-      <description>Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This des...</description>
-      <link>https://arxiv.org/abs/2612.30448</link>
-      <guid>https://arxiv.org/abs/2612.30448#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression (2026-12-21)</title>
-      <description>Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data...</description>
-      <link>http://arxiv.org/abs/2612.31030v1</link>
-      <guid>http://arxiv.org/abs/2612.31030v1#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs (2026-12-21)</title>
-      <description>Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verifica...</description>
-      <link>http://arxiv.org/abs/2612.30879v1</link>
-      <guid>http://arxiv.org/abs/2612.30879v1#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments (2026-12-21)</title>
-      <description>In online Customer Service Automation, the evaluation of Large Language Models (LLMs)-based Agentic AI systems remains a critical challenge due to the lack of interactive environments that capture rea...</description>
-      <link>http://arxiv.org/abs/2612.30753v1</link>
-      <guid>http://arxiv.org/abs/2612.30753v1#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Cloning Atari Worlds: Learning Games in the Weights (2026-12-21)</title>
-      <description>Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and ...</description>
-      <link>https://arxiv.org/abs/2612.13841</link>
-      <guid>https://arxiv.org/abs/2612.13841#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging (2026-12-21)</title>
-      <description>Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We inve...</description>
-      <link>https://arxiv.org/abs/2612.30467</link>
-      <guid>https://arxiv.org/abs/2612.30467#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (2026-12-21)</title>
-      <description>Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific...</description>
-      <link>https://arxiv.org/abs/2612.30215</link>
-      <guid>https://arxiv.org/abs/2612.30215#2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
