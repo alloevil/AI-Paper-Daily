@@ -5,8 +5,15 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>📊 Weekly roundup 2026-W53 (2026-12-22 ~ 2026-12-28)</title>
+      <description>Top 15 of the last 7 days by heat: WorkX: A Privacy-first and Cost-efficient AI Assistant; Self-Managing Agent Teams Achieve Collective Intelligence; Organizational AGI: From Autonomous Agents to Self-Evolving Organizations; Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence; CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation…</description>
+      <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W53.html</link>
+      <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W53.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>📊 Weekly roundup 2026-W52 (2026-12-15 ~ 2026-12-21)</title>
       <description>Top 15 of the last 7 days by heat: WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence; Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation; Delta3R: Delta Memory for Streaming 3D Reconstruction; COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks; AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?…</description>
