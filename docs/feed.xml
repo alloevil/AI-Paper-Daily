@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W53 (2026-12-22 ~ 2026-12-28)</title>
@@ -146,6 +146,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (2026-12-29)</title>
+      <description>We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressiv...</description>
+      <link>https://arxiv.org/abs/2612.44721</link>
+      <guid>https://arxiv.org/abs/2612.44721#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation (2026-12-29)</title>
+      <description>Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...</description>
+      <link>https://arxiv.org/abs/2612.45387</link>
+      <guid>https://arxiv.org/abs/2612.45387#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory (2026-12-29)</title>
+      <description>LLM agents increasingly work with screenshots, photos and documents, so long-term memory must carry visual evidence: images seen once, weeks earlier, that a later question depends on. Delivering the r...</description>
+      <link>http://arxiv.org/abs/2612.44183v1</link>
+      <guid>http://arxiv.org/abs/2612.44183v1#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome (2026-12-29)</title>
+      <description>Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each cop...</description>
+      <link>https://arxiv.org/abs/2612.44391</link>
+      <guid>https://arxiv.org/abs/2612.44391#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration (2026-12-29)</title>
+      <description>Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on ...</description>
+      <link>https://arxiv.org/abs/2612.44332</link>
+      <guid>https://arxiv.org/abs/2612.44332#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation (2026-12-29)</title>
+      <description>Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of...</description>
+      <link>https://arxiv.org/abs/2612.44940</link>
+      <guid>https://arxiv.org/abs/2612.44940#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader (2026-12-29)</title>
+      <description>In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a gro...</description>
+      <link>https://arxiv.org/abs/2612.45079</link>
+      <guid>https://arxiv.org/abs/2612.45079#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models (2026-12-29)</title>
+      <description>Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops...</description>
+      <link>https://arxiv.org/abs/2612.44397</link>
+      <guid>https://arxiv.org/abs/2612.44397#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose (2026-12-29)</title>
+      <description>Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric ...</description>
+      <link>https://arxiv.org/abs/2612.44071</link>
+      <guid>https://arxiv.org/abs/2612.44071#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions (2026-12-29)</title>
+      <description>LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontane...</description>
+      <link>http://arxiv.org/abs/2612.45306v1</link>
+      <guid>http://arxiv.org/abs/2612.45306v1#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases (2026-12-26)</title>
@@ -426,76 +496,6 @@
       <link>https://arxiv.org/abs/2612.34071</link>
       <guid>https://arxiv.org/abs/2612.34071#2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Ichnia: From General to Medical Deep Research (2026-12-22)</title>
-      <description>Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of e...</description>
-      <link>https://arxiv.org/abs/2612.34550</link>
-      <guid>https://arxiv.org/abs/2612.34550#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans (2026-12-22)</title>
-      <description>We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. Th...</description>
-      <link>https://arxiv.org/abs/2612.34577</link>
-      <guid>https://arxiv.org/abs/2612.34577#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Keep Moving, Robot (2026-12-22)</title>
-      <description>Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command ...</description>
-      <link>https://arxiv.org/abs/2612.35234</link>
-      <guid>https://arxiv.org/abs/2612.35234#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? (2026-12-22)</title>
-      <description>Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing be...</description>
-      <link>https://arxiv.org/abs/2612.33947</link>
-      <guid>https://arxiv.org/abs/2612.33947#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents (2026-12-22)</title>
-      <description>We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B visi...</description>
-      <link>https://arxiv.org/abs/2612.35146</link>
-      <guid>https://arxiv.org/abs/2612.35146#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 SyncStream: Implicit Two-View Video Streaming (2026-12-22)</title>
-      <description>We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames...</description>
-      <link>https://arxiv.org/abs/2612.35477</link>
-      <guid>https://arxiv.org/abs/2612.35477#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories (2026-12-22)</title>
-      <description>To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess w...</description>
-      <link>https://arxiv.org/abs/2612.34082</link>
-      <guid>https://arxiv.org/abs/2612.34082#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding (2026-12-22)</title>
-      <description>Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasonin...</description>
-      <link>https://arxiv.org/abs/2612.35187</link>
-      <guid>https://arxiv.org/abs/2612.35187#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Delta3R: Delta Memory for Streaming 3D Reconstruction (2026-12-21)</title>
-      <description>Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and pe...</description>
-      <link>https://arxiv.org/abs/2612.31363</link>
-      <guid>https://arxiv.org/abs/2612.31363#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards? (2026-12-21)</title>
-      <description>While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to ...</description>
-      <link>https://arxiv.org/abs/2612.31262</link>
-      <guid>https://arxiv.org/abs/2612.31262#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
