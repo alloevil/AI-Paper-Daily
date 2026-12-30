@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W53 (2026-12-22 ~ 2026-12-28)</title>
@@ -146,6 +146,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services (2026-12-30)</title>
+      <description>We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful,...</description>
+      <link>https://arxiv.org/abs/2612.43893</link>
+      <guid>https://arxiv.org/abs/2612.43893#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 PixelWorld: Physically Consistent Video Generation with Pixel Programming (2026-12-30)</title>
+      <description>Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but...</description>
+      <link>https://arxiv.org/abs/2612.47147</link>
+      <guid>https://arxiv.org/abs/2612.47147#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers (2026-12-30)</title>
+      <description>In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire prece...</description>
+      <link>https://arxiv.org/abs/2612.46746</link>
+      <guid>https://arxiv.org/abs/2612.46746#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 MemGist: Towards Autonomous Hybrid Memory for Large Language Models (2026-12-30)</title>
+      <description>The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory arch...</description>
+      <link>https://arxiv.org/abs/2612.45943</link>
+      <guid>https://arxiv.org/abs/2612.45943#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems (2026-12-30)</title>
+      <description>As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enact...</description>
+      <link>http://arxiv.org/abs/2612.46899v1</link>
+      <guid>http://arxiv.org/abs/2612.46899v1#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems (2026-12-30)</title>
+      <description>Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study...</description>
+      <link>http://arxiv.org/abs/2612.46553v1</link>
+      <guid>http://arxiv.org/abs/2612.46553v1#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models (2026-12-30)</title>
+      <description>Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal sco...</description>
+      <link>http://arxiv.org/abs/2612.46406v1</link>
+      <guid>http://arxiv.org/abs/2612.46406v1#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents (2026-12-30)</title>
+      <description>Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the ...</description>
+      <link>http://arxiv.org/abs/2612.46389v1</link>
+      <guid>http://arxiv.org/abs/2612.46389v1#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 The Cost of Late Choice: How Audit Guarantees Scale in Multi-Agent Systems (2026-12-30)</title>
+      <description>When an automated system supports an action with parallel agent branches while an auditor inspects a random subset of $b$ of $d$ roles, the guarantee depends on how many distinct evidence histories re...</description>
+      <link>http://arxiv.org/abs/2612.46244v1</link>
+      <guid>http://arxiv.org/abs/2612.46244v1#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents (2026-12-30)</title>
+      <description>We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled i...</description>
+      <link>http://arxiv.org/abs/2612.45911v1</link>
+      <guid>http://arxiv.org/abs/2612.45911v1#2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (2026-12-29)</title>
@@ -426,76 +496,6 @@
       <link>https://arxiv.org/abs/2612.37744</link>
       <guid>https://arxiv.org/abs/2612.37744#2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Looping Can Improve LLM Self-Assessment (2026-12-23)</title>
-      <description>Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self...</description>
-      <link>https://arxiv.org/abs/2612.36998</link>
-      <guid>https://arxiv.org/abs/2612.36998#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 RwR: Reconstructing High-Resolution Features without Reconstruction Loss (2026-12-23)</title>
-      <description>Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. He...</description>
-      <link>https://arxiv.org/abs/2612.36271</link>
-      <guid>https://arxiv.org/abs/2612.36271#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (2026-12-23)</title>
-      <description>We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from unive...</description>
-      <link>https://arxiv.org/abs/2612.37602</link>
-      <guid>https://arxiv.org/abs/2612.37602#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 VOVR: Effective Vision-Only Video Restoration (2026-12-23)</title>
-      <description>Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visu...</description>
-      <link>https://arxiv.org/abs/2612.37737</link>
-      <guid>https://arxiv.org/abs/2612.37737#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Scene-to-Scene Translation in 3D with Video Generative Priors (2026-12-23)</title>
-      <description>Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unifi...</description>
-      <link>https://arxiv.org/abs/2612.36757</link>
-      <guid>https://arxiv.org/abs/2612.36757#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Mira-Action: Canonical Visual Action Maps for Robotic World Models (2026-12-23)</title>
-      <description>Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We i...</description>
-      <link>https://arxiv.org/abs/2612.36781</link>
-      <guid>https://arxiv.org/abs/2612.36781#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation (2026-12-23)</title>
-      <description>On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-special...</description>
-      <link>https://arxiv.org/abs/2612.36522</link>
-      <guid>https://arxiv.org/abs/2612.36522#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents (2026-12-23)</title>
-      <description>Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fail...</description>
-      <link>http://arxiv.org/abs/2612.36512v1</link>
-      <guid>http://arxiv.org/abs/2612.36512v1#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Self-Managing Agent Teams Achieve Collective Intelligence (2026-12-22)</title>
-      <description>Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in d...</description>
-      <link>https://arxiv.org/abs/2612.34628</link>
-      <guid>https://arxiv.org/abs/2612.34628#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation (2026-12-22)</title>
-      <description>Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulat...</description>
-      <link>https://arxiv.org/abs/2612.34071</link>
-      <guid>https://arxiv.org/abs/2612.34071#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
