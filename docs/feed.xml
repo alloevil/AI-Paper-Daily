@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W53 (2026-12-22 ~ 2026-12-28)</title>
@@ -146,6 +146,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Omni Agents' Last Exam (2026-12-31)</title>
+      <description>While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visu...</description>
+      <link>https://arxiv.org/abs/2612.48994</link>
+      <guid>https://arxiv.org/abs/2612.48994#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Learning the dynamics of clinical trajectories during hospitalization (2026-12-31)</title>
+      <description>Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental cha...</description>
+      <link>https://arxiv.org/abs/2612.47620</link>
+      <guid>https://arxiv.org/abs/2612.47620#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 SkyCUA: Towards Real-Time Computer-Use Agents (2026-12-31)</title>
+      <description>Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that lea...</description>
+      <link>https://arxiv.org/abs/2612.48821</link>
+      <guid>https://arxiv.org/abs/2612.48821#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use (2026-12-31)</title>
+      <description>We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models...</description>
+      <link>https://arxiv.org/abs/2612.48633</link>
+      <guid>https://arxiv.org/abs/2612.48633#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 R-DiT: Recursive Diffusion Transformers (2026-12-31)</title>
+      <description>Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth...</description>
+      <link>https://arxiv.org/abs/2612.48479</link>
+      <guid>https://arxiv.org/abs/2612.48479#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Learning Motion Correspondence for Generative Line-Art Inbetweening (2026-12-31)</title>
+      <description>Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. S...</description>
+      <link>https://arxiv.org/abs/2612.47616</link>
+      <guid>https://arxiv.org/abs/2612.47616#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code (2026-12-31)</title>
+      <description>Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former...</description>
+      <link>https://arxiv.org/abs/2612.48731</link>
+      <guid>https://arxiv.org/abs/2612.48731#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses (2026-12-31)</title>
+      <description>When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in thi...</description>
+      <link>http://arxiv.org/abs/2612.48915v1</link>
+      <guid>http://arxiv.org/abs/2612.48915v1#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts (2026-12-31)</title>
+      <description>LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checke...</description>
+      <link>http://arxiv.org/abs/2612.48295v1</link>
+      <guid>http://arxiv.org/abs/2612.48295v1#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot (2026-12-31)</title>
+      <description>When a primary tool fails, engineers often wrap it in a Circuit Breaker: routing traffic to a fallback during cooldown, issuing one half-open probe once recovery is plausible, and restoring or re-open...</description>
+      <link>http://arxiv.org/abs/2612.48064v1</link>
+      <guid>http://arxiv.org/abs/2612.48064v1#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services (2026-12-30)</title>
@@ -426,76 +496,6 @@
       <link>https://arxiv.org/abs/2612.38306</link>
       <guid>https://arxiv.org/abs/2612.38306#2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (2026-12-24)</title>
-      <description>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex...</description>
-      <link>https://arxiv.org/abs/2612.39766</link>
-      <guid>https://arxiv.org/abs/2612.39766#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 See2Work: Benchmarking Working Agents in Realistic Visual Workspaces (2026-12-24)</title>
-      <description>AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent respon...</description>
-      <link>https://arxiv.org/abs/2612.39200</link>
-      <guid>https://arxiv.org/abs/2612.39200#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS (2026-12-24)</title>
-      <description>Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply...</description>
-      <link>https://arxiv.org/abs/2612.38455</link>
-      <guid>https://arxiv.org/abs/2612.38455#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 JevBot: Embodied Decision Models as Efficient Robot-Use Agents (2026-12-24)</title>
-      <description>Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reaso...</description>
-      <link>https://arxiv.org/abs/2612.38446</link>
-      <guid>https://arxiv.org/abs/2612.38446#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Imagining: Text-Only Training for Streaming Omni-Modal Interaction (2026-12-24)</title>
-      <description>A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to ...</description>
-      <link>https://arxiv.org/abs/2612.38500</link>
-      <guid>https://arxiv.org/abs/2612.38500#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents (2026-12-24)</title>
-      <description>Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module test...</description>
-      <link>http://arxiv.org/abs/2612.39541v1</link>
-      <guid>http://arxiv.org/abs/2612.39541v1#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents (2026-12-24)</title>
-      <description>Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produ...</description>
-      <link>http://arxiv.org/abs/2612.38940v1</link>
-      <guid>http://arxiv.org/abs/2612.38940v1#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium? (2026-12-24)</title>
-      <description>An LLM agent in a game can pay for extra samples and combine them into one decision. We ask how many samples it needs, and how to combine them, when the equilibrium is mixed. Both depend on the distri...</description>
-      <link>http://arxiv.org/abs/2612.38412v1</link>
-      <guid>http://arxiv.org/abs/2612.38412v1#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorkX: A Privacy-first and Cost-efficient AI Assistant (2026-12-23)</title>
-      <description>As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-devi...</description>
-      <link>https://arxiv.org/abs/2612.36899</link>
-      <guid>https://arxiv.org/abs/2612.36899#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE (2026-12-23)</title>
-      <description>Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...</description>
-      <link>https://arxiv.org/abs/2612.37744</link>
-      <guid>https://arxiv.org/abs/2612.37744#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
