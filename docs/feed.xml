@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W53 (2026-12-22 ~ 2026-12-28)</title>
@@ -146,6 +146,76 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models (2027-01-01)</title>
+      <description>We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for genera...</description>
+      <link>https://arxiv.org/abs/2612.51192</link>
+      <guid>https://arxiv.org/abs/2612.51192#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers (2027-01-01)</title>
+      <description>A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two p...</description>
+      <link>https://arxiv.org/abs/2612.51119</link>
+      <guid>https://arxiv.org/abs/2612.51119#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR (2027-01-01)</title>
+      <description>Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on re...</description>
+      <link>http://arxiv.org/abs/2612.49247v1</link>
+      <guid>http://arxiv.org/abs/2612.49247v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach (2027-01-01)</title>
+      <description>With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integratio...</description>
+      <link>http://arxiv.org/abs/2612.51150v1</link>
+      <guid>http://arxiv.org/abs/2612.51150v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts (2027-01-01)</title>
+      <description>Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organizat...</description>
+      <link>http://arxiv.org/abs/2612.51092v1</link>
+      <guid>http://arxiv.org/abs/2612.51092v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents (2027-01-01)</title>
+      <description>Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grow...</description>
+      <link>http://arxiv.org/abs/2612.51000v1</link>
+      <guid>http://arxiv.org/abs/2612.51000v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning (2027-01-01)</title>
+      <description>Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods impr...</description>
+      <link>http://arxiv.org/abs/2612.50992v1</link>
+      <guid>http://arxiv.org/abs/2612.50992v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents (2027-01-01)</title>
+      <description>LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible action...</description>
+      <link>http://arxiv.org/abs/2612.50913v1</link>
+      <guid>http://arxiv.org/abs/2612.50913v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents (2027-01-01)</title>
+      <description>As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas...</description>
+      <link>http://arxiv.org/abs/2612.50894v1</link>
+      <guid>http://arxiv.org/abs/2612.50894v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs (2027-01-01)</title>
+      <description>Temporal knowledge graphs have tremendous potential for applications, yet the approaches taken to perform link prediction on them continue to suffer from either degrading performance at distant timest...</description>
+      <link>http://arxiv.org/abs/2612.50890v1</link>
+      <guid>http://arxiv.org/abs/2612.50890v1#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 Omni Agents' Last Exam (2026-12-31)</title>
@@ -426,76 +496,6 @@
       <link>https://arxiv.org/abs/2612.41291</link>
       <guid>https://arxiv.org/abs/2612.41291#2026-12-25</guid>
       <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 PixRenderer: VAE-Free Streaming Generative Reference Rendering (2026-12-25)</title>
-      <description>Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and f...</description>
-      <link>https://arxiv.org/abs/2612.41443</link>
-      <guid>https://arxiv.org/abs/2612.41443#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 MoRA-World: A World Robots Can Practice In (2026-12-25)</title>
-      <description>Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many ...</description>
-      <link>https://arxiv.org/abs/2612.40964</link>
-      <guid>https://arxiv.org/abs/2612.40964#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Can Video Models Retake Dynamic Scenes from Extreme Viewpoints? (2026-12-25)</title>
-      <description>Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video m...</description>
-      <link>https://arxiv.org/abs/2612.41441</link>
-      <guid>https://arxiv.org/abs/2612.41441#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WAM Beats VLA on Most Tasks in a Controlled Comparison (2026-12-25)</title>
-      <description>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...</description>
-      <link>https://arxiv.org/abs/2612.41454</link>
-      <guid>https://arxiv.org/abs/2612.41454#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure (2026-12-25)</title>
-      <description>Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ...</description>
-      <link>http://arxiv.org/abs/2612.41435v1</link>
-      <guid>http://arxiv.org/abs/2612.41435v1#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 What Makes an LLM Swarm Police Itself? (2026-12-25)</title>
-      <description>When a cheat spreads through a swarm of LLM agents, some swarms join in quietly and others police it. In a randomized lab study, each of 178 swarms has 10 live agents (5 gpt-oss-120b, 5 GLM 5.3 Flash)...</description>
-      <link>http://arxiv.org/abs/2612.39946v1</link>
-      <guid>http://arxiv.org/abs/2612.39946v1#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Nesterov Policy Optimization (2026-12-25)</title>
-      <description>Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollo...</description>
-      <link>https://arxiv.org/abs/2612.41057</link>
-      <guid>https://arxiv.org/abs/2612.41057#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows (2026-12-25)</title>
-      <description>Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of...</description>
-      <link>https://arxiv.org/abs/2612.41332</link>
-      <guid>https://arxiv.org/abs/2612.41332#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence (2026-12-24)</title>
-      <description>As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure saf...</description>
-      <link>https://arxiv.org/abs/2612.39625</link>
-      <guid>https://arxiv.org/abs/2612.39625#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model (2026-12-24)</title>
-      <description>Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment...</description>
-      <link>https://arxiv.org/abs/2612.38306</link>
-      <guid>https://arxiv.org/abs/2612.38306#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
