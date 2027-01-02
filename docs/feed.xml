@@ -5,7 +5,7 @@
     <description>Daily AI paper digest · Agents / RAG / Knowledge graphs</description>
     <link>https://alloevil.github.io/AI-Paper-Daily</link>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://alloevil.github.io/AI-Paper-Daily/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>📊 Weekly roundup 2026-W53 (2026-12-22 ~ 2026-12-28)</title>
@@ -146,6 +146,55 @@
       <link>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</link>
       <guid>https://alloevil.github.io/AI-Paper-Daily/weekly-2026-W34.html</guid>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes (2027-01-02)</title>
+      <description>Language models that estimate clinical risk can name outcomes that evidence does not support. We evaluated graph-in-the-loop, in which knowledge-graph edges compatible with a patient's record define t...</description>
+      <link>http://arxiv.org/abs/2612.50801v1</link>
+      <guid>http://arxiv.org/abs/2612.50801v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation (2027-01-02)</title>
+      <description>Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent Sys...</description>
+      <link>http://arxiv.org/abs/2612.50755v1</link>
+      <guid>http://arxiv.org/abs/2612.50755v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks (2027-01-02)</title>
+      <description>Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to veri...</description>
+      <link>http://arxiv.org/abs/2612.50677v1</link>
+      <guid>http://arxiv.org/abs/2612.50677v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Arena-OM: Agent Harness for Ontology Matching Evaluation (2027-01-02)</title>
+      <description>Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM system...</description>
+      <link>http://arxiv.org/abs/2612.50420v1</link>
+      <guid>http://arxiv.org/abs/2612.50420v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs (2027-01-02)</title>
+      <description>Knowledge graph foundation models answer link-prediction queries on unseen graphs but do not indicate which answers are correct. A finite-sample certificate returns a subset of answers with a bounded ...</description>
+      <link>http://arxiv.org/abs/2612.50418v1</link>
+      <guid>http://arxiv.org/abs/2612.50418v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication (2027-01-02)</title>
+      <description>Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task plan...</description>
+      <link>http://arxiv.org/abs/2612.50345v1</link>
+      <guid>http://arxiv.org/abs/2612.50345v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>📄 Ontology World Models (2027-01-02)</title>
+      <description>Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an expli...</description>
+      <link>http://arxiv.org/abs/2612.50332v1</link>
+      <guid>http://arxiv.org/abs/2612.50332v1#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>📄 DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models (2027-01-01)</title>
@@ -447,55 +496,6 @@
       <link>http://arxiv.org/abs/2612.41368v1</link>
       <guid>http://arxiv.org/abs/2612.41368v1#2026-12-26</guid>
       <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It (2026-12-26)</title>
-      <description>We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monit...</description>
-      <link>http://arxiv.org/abs/2612.41276v1</link>
-      <guid>http://arxiv.org/abs/2612.41276v1#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Evolving Agent Expertise from Conversational Feedback (2026-12-26)</title>
-      <description>Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is diffic...</description>
-      <link>http://arxiv.org/abs/2612.41207v1</link>
-      <guid>http://arxiv.org/abs/2612.41207v1#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design (2026-12-26)</title>
-      <description>Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally as...</description>
-      <link>http://arxiv.org/abs/2612.40937v1</link>
-      <guid>http://arxiv.org/abs/2612.40937v1#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities (2026-12-26)</title>
-      <description>Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances...</description>
-      <link>http://arxiv.org/abs/2612.40836v1</link>
-      <guid>http://arxiv.org/abs/2612.40836v1#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution (2026-12-26)</title>
-      <description>The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent'...</description>
-      <link>http://arxiv.org/abs/2612.40763v1</link>
-      <guid>http://arxiv.org/abs/2612.40763v1#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (2026-12-25)</title>
-      <description>Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and o...</description>
-      <link>https://arxiv.org/abs/2612.31967</link>
-      <guid>https://arxiv.org/abs/2612.31967#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>📄 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (2026-12-25)</title>
-      <description>Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request...</description>
-      <link>https://arxiv.org/abs/2612.41291</link>
-      <guid>https://arxiv.org/abs/2612.41291#2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
